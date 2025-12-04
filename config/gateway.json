@@ -1,0 +1,6 @@
+{
+  "listen_port": 8888,
+  "redis_url": "redis://127.0.0.1:6379/0",
+  "limit_qps": 100000,
+  "consul_url": "http://127.0.0.1:8500"
+}

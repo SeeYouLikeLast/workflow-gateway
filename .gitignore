@@ -1,0 +1,19 @@
+# 忽略编译生成的目录
+build/
+cmake-build-debug/
+
+# 忽略可执行文件
+gateway
+server/server
+test/benchmark
+
+# 忽略临时对象文件
+*.o
+*.d
+*.a
+*.so
+
+# 忽略 IDE 配置 (可选)
+.vscode/
+.idea/
+.DS_Store

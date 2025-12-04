@@ -1,0 +1,7 @@
+{
+  "/user": "user-service",
+  "/order": "order-service",
+  "/pay": "pay-service",
+  "/static": "static-service",
+  "/": "default-service"
+}
